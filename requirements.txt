@@ -1,0 +1,6 @@
+streamlit>=1.35.0
+parselmouth>=0.4.3
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
